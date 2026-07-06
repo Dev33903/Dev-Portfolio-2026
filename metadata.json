@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Premium, AI-native email client landing page with cinematic motion and smart inbox features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
